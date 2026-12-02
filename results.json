@@ -1,0 +1,16 @@
+{
+  "accuracy": 0.8918918918918919,
+  "precision": 0.9041095890410958,
+  "recall_sensitivity": 0.9295774647887324,
+  "specificity": 0.825,
+  "f1": 0.9166666666666666,
+  "TP": 66,
+  "TN": 33,
+  "FP": 7,
+  "FN": 5,
+  "test_images": 111,
+  "train_time_s": 104.1599190235138,
+  "model_size_mb": 39.700086,
+  "inference_ms": 115.07443542000146,
+  "hardware": "CPU"
+}
